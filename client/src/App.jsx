@@ -4,7 +4,7 @@ import NavBar from "./components/navbar";
 import Hero from "./components/Hero";
 
 import Filter from "./components/filter";
-import About from "./components/about";
+import About from "./components/About";
 import Insights from "./components/insights";
 import Commission from "./components/comission";
 import ReportLost from "./pages/ReportLost";

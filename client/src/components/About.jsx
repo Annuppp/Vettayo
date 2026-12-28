@@ -1,4 +1,4 @@
-import aboutImg from "../assets/about-Img.png";
+import aboutImg from "../assets/about-img.png";
 
 function About() {
   return (
